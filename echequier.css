@@ -1,0 +1,10 @@
+td {
+    background-color: rgb(16, 252, 47);
+    border: thin solid black;
+    width: 75px;
+    height: 75px;
+}
+tr:nth-child(even) td:nth-child(even),
+tr:nth-child(odd) td:nth-child(odd){
+    background-color: rgb(17, 202, 253);
+}
